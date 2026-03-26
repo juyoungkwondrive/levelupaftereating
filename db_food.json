@@ -1,0 +1,646 @@
+[
+  {
+    "id": 1,
+    "name": "학동수제비",
+    "type": "한식",
+    "distance_desc": "도보 4분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.515516,
+    "lng": 127.032738,
+    "menu": [
+      { "name": "수제비", "price": "9000" },
+      { "name": "김치수제비", "price": "10000" },
+      { "name": "들깨수제비", "price": "10000" }
+    ],
+    "photo": "images/food/1.png",
+    "reviews": ["수제비가 쫄깃하고 맛있어요.", "국물이 시원해서 해장용으로 딱입니다.", "점심시간에 사람이 많아요."]
+  },
+  {
+    "id": 2,
+    "name": "이태리부대찌개",
+    "type": "한식",
+    "distance_desc": "도보 3분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.515806,
+    "lng": 127.032328,
+    "menu": [
+      { "name": "부대찌개", "price": "10000" },
+      { "name": "부대전골", "price": "11000" }
+    ],
+    "photo": "images/food/2.png",
+    "reviews": ["햄이 푸짐하게 들어있어서 좋아요!", "밥이랑 라면사리 무한리필 최고!", "가성비 좋은 점심식사였습니다."]
+  },
+  {
+    "id": 3,
+    "name": "동천홍",
+    "type": "중식",
+    "distance_desc": "도보 4분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.51559,
+    "lng": 127.03278,
+    "menu": [
+      { "name": "짜장면", "price": "9000" },
+      { "name": "짬뽕", "price": "11000" },
+      { "name": "차돌짬뽕", "price": "14000" }
+    ],
+    "photo": "images/food/3.png",
+    "reviews": ["음식이 깔끔하고 맛있습니다.", "홀이 넓어서 단체로 가기 좋아요."]
+  },
+  {
+    "id": 4,
+    "name": "홍명",
+    "type": "중식",
+    "distance_desc": "도보 5분",
+    "rating": 3,
+    "cleanliness": 3,
+    "lat": 37.514562,
+    "lng": 127.029449,
+    "menu": [
+      { "name": "짜장면", "price": "9000" },
+      { "name": "간짜장", "price": "11000" },
+      { "name": "짬뽕", "price": "11000" }
+    ],
+    "photo": "images/food/4.png",
+    "reviews": ["옛날 느낌의 중식당이에요.", "간짜장이 맛있습니다."]
+  },
+  {
+    "id": 5,
+    "name": "논현삼겹",
+    "type": "한식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.515997,
+    "lng": 127.030903,
+    "menu": [
+      { "name": "삼겹구이정식", "price": "12000" },
+      { "name": "돼지불백정식", "price": "12000" },
+      { "name": "돼지김치찌개", "price": "12000" }
+    ],
+    "photo": "images/food/5.png",
+    "reviews": ["고기가 신선하고 두툼해요.", "직원분들이 친절하고 고기도 구워주셔서 편해요.", "회식 장소로 추천합니다."]
+  },
+  {
+    "id": 6,
+    "name": "롯데리아",
+    "type": "패스트푸드",
+    "distance_desc": "도보 2분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.515184,
+    "lng": 127.033174,
+    "menu": [],
+    "photo": "images/food/6.png",
+    "reviews": ["간단하게 한 끼 해결하기 좋아요.", "음식이 빨리 나와서 좋습니다."]
+  },
+  {
+    "id": 7,
+    "name": "맘스터치",
+    "type": "패스트푸드",
+    "distance_desc": "도보 1분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.515003,
+    "lng": 127.032663,
+    "menu": [],
+    "photo": "images/food/7.png",
+    "reviews": ["역시 치킨버거는 맘스터치!", "주문 즉시 만들어서 조금 기다려야 하지만 맛있어요."]
+  },
+  {
+    "id": 8,
+    "name": "KFC",
+    "type": "패스트푸드",
+    "distance_desc": "도보 2분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.515067,
+    "lng": 127.033054,
+    "menu": [],
+    "photo": "images/food/8.png",
+    "reviews": ["치킨이 바삭하고 맛있어요.", "비스켓은 꼭 드세요!"]
+  },
+  {
+    "id": 9,
+    "name": "헤야",
+    "type": "일식",
+    "distance_desc": "도보 6분",
+    "rating": 5,
+    "cleanliness": 4,
+    "lat": 37.516648,
+    "lng": 127.030137,
+    "menu": [
+      { "name": "오또코노함박스테이크", "price": "12000" },
+      { "name": "온나노함박스테이크", "price": "12000" },
+      { "name": "카레함박스테이크", "price": "12000" }
+    ],
+    "photo": "images/food/9.png",
+    "reviews": ["해산물이 정말 신선하고 푸짐합니다.", "웨이팅이 있지만 기다릴 가치가 있어요.", "분위기가 좋아서 데이트하기에도 좋아요."]
+  },
+  {
+    "id": 10,
+    "name": "류몽민",
+    "type": "중식",
+    "distance_desc": "도보 5분",
+    "rating": 5,
+    "cleanliness": 4,
+    "lat": 37.514572,
+    "lng": 127.028908,
+    "menu": [
+      { "name": "직화닭갈비", "price": "(런치)10500" },
+      { "name": "갈릭직화닭갈비", "price": "(런치)11000" },
+      { "name": "고소면", "price": "9500" }
+    ],
+    "photo": "images/food/10.png",
+    "reviews": ["탕수육이 정말 바삭하고 맛있어요.", "인생 탕수육입니다!"]
+  },
+  {
+    "id": 11,
+    "name": "완도상회",
+    "type": "한식",
+    "distance_desc": "도보 6분",
+    "rating": 3,
+    "cleanliness": 3,
+    "lat": 37.516336,
+    "lng": 127.032536,
+    "menu": [
+      { "name": "반반치킨", "price": "19900" },
+      { "name": "시장통닭", "price": "15000" }
+    ],
+    "photo": "images/food/11.png",
+    "reviews": ["해산물이 싱싱해요.", "점심에 먹기엔 가격이 좀 있네요."]
+  },
+  {
+    "id": 12,
+    "name": "미가한우 치킨처럼",
+    "type": "한식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.515876,
+    "lng": 127.030592,
+    "menu": [],
+    "photo": "images/food/12.png",
+    "reviews": ["점심특선 가성비가 좋아요.", "반찬이 깔끔하고 맛있습니다."]
+  },
+  {
+    "id": 13,
+    "name": "담미온",
+    "type": "한식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.516004,
+    "lng": 127.030207,
+    "menu": [
+      { "name": "수육국밥", "price": "10000" },
+      { "name": "순대국밥", "price": "10000" },
+      { "name": "얼큰국밥", "price": "10000" }
+    ],
+    "photo": "images/food/13.png",
+    "reviews": ["24시간이라 언제든 갈 수 있어서 좋아요.", "국물이 진하고 맛있습니다.", "혼밥하기 좋은 곳."]
+  },
+  {
+    "id": 14,
+    "name": "명동 칼국수 샤브샤브",
+    "type": "한식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.514957,
+    "lng": 127.031059,
+    "menu": [
+      { "name": "칼국수보쌈정식", "price": "12000" },
+      { "name": "칼국수제육정식", "price": "11000" }
+    ],
+    "photo": "images/food/14.png",
+    "reviews": ["칼칼한 국물이 일품이에요.", "볶음밥은 꼭 먹어야 합니다.", "언제나 사람이 많아요."]
+  },
+  {
+    "id": 15,
+    "name": "투고샐러드",
+    "type": "샐러드&샌드위치",
+    "distance_desc": "도보 8분",
+    "rating": 5,
+    "cleanliness": 3,
+    "lat": 37.515644,
+    "lng": 127.026849,
+    "menu": [
+      { "name": "닭다리살통곡물샐러드", "price": "10500" },
+      { "name": "치폴레파스타샐러드", "price": "8500" },
+      { "name": "갈릭치킨그랩샐러드", "price": "6900" }
+    ],
+    "photo": "images/food/15.png",
+    "reviews": ["🌟동훈쌤 1pick!🌟.", "가볍게 먹고 싶을 때 자주 가요.", "토핑 추가해서 먹으면 더 맛있어요."]
+  },
+  {
+    "id": 16,
+    "name": "샐러디",
+    "type": "샐러드&샌드위치",
+    "distance_desc": "도보 9분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.513802,
+    "lng": 127.029133,
+    "menu": [
+      { "name": "우삼겹메밀면누들", "price": "9300" },
+      { "name": "칠리베이컨포케", "price": "8900" },
+      { "name": "맥시칸랩샌드위치", "price": null }
+    ],
+    "photo": "images/food/16.png",
+    "reviews": ["다양한 메뉴가 있어서 좋아요.", "웜볼이 든든하고 맛있어요."]
+  },
+  {
+    "id": 17,
+    "name": "본죽",
+    "type": "한식",
+    "distance_desc": "도보 9분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.513876,
+    "lng": 127.029023,
+    "menu": [
+      { "name": "장조림버터비빔밥", "price": "12000" },
+      { "name": "쇠고기야채죽", "price": "12000" },
+      { "name": "김치낙지죽", "price": "12500" }
+    ],
+    "photo": "images/food/17.png",
+    "reviews": ["속이 안 좋을 때 최고에요.", "깔끔하고 든든합니다."]
+  },
+  {
+    "id": 18,
+    "name": "미아사이공",
+    "type": "아시안",
+    "distance_desc": "도보 4분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.518277,
+    "lng": 127.030331,
+    "menu": [
+      { "name": "퍼보", "price": "11000" },
+      { "name": "분짜", "price": "15000" },
+      { "name": "껌승", "price": "14000" }
+    ],
+    "photo": "images/food/18.png",
+    "reviews": ["국물이 진하고 맛있어요.", "현지 느낌 나는 쌀국수집이에요."]
+  },
+  {
+    "id": 19,
+    "name": "하남돼지",
+    "type": "한식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.516489,
+    "lng": 127.033629,
+    "menu": [],
+    "photo": "images/food/19.png",
+    "reviews": ["고기를 다 구워줘서 편하고 좋아요.", "명이나물이랑 같이 먹으면 꿀맛!"]
+  },
+  {
+    "id": 20,
+    "name": "물고기자리",
+    "type": "일식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.516557,
+    "lng": 127.03373,
+    "menu": [
+      { "name": "고등어구이", "price": "13000" },
+      { "name": "삼치구이", "price": "12000" },
+      { "name": "갈치조림", "price": "13000" }
+    ],
+    "photo": "images/food/20.png",
+    "reviews": ["회가 신선하고 맛있어요.", "가성비 좋은 횟집입니다."]
+  },
+  {
+    "id": 21,
+    "name": "카츠공방",
+    "type": "일식",
+    "distance_desc": "도보 6분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.514718,
+    "lng": 127.029568,
+    "menu": [
+      { "name": "로스카츠", "price": "12000" },
+      { "name": "치즈카츠", "price": "14000" },
+      { "name": "마제소바", "price": "11000" }
+    ],
+    "photo": "images/food/21.png",
+    "reviews": ["고기가 두툼하고 부드러워요.", "튀김이 바삭하고 맛있습니다."]
+  },
+  {
+    "id": 22,
+    "name": "우제홍 초밥",
+    "type": "일식",
+    "distance_desc": "도보 8분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.514466,
+    "lng": 127.029688,
+    "menu": [
+      { "name": "우동정식", "price": "11000" },
+      { "name": "모밀정식", "price": "11000" },
+      { "name": "라멘정식", "price": "11000" }
+    ],
+    "photo": "images/food/22.png",
+    "reviews": ["가성비 좋은 초밥집.", "회가 길고 두툼해요."]
+  },
+  {
+    "id": 23,
+    "name": "코마츠",
+    "type": "일식",
+    "distance_desc": "도보 4분",
+    "rating": 3,
+    "cleanliness": 4,
+    "lat": 37.515777,
+    "lng": 127.031616,
+    "menu": [
+      { "name": "아부라소바", "price": "11500" },
+      { "name": "소유라멘", "price": "11000" },
+      { "name": "시오라멘", "price": "11000" }
+    ],
+    "photo": "images/food/23.png",
+    "reviews": ["국물이 진하고 맛있어요.", "일본 현지에서 먹는 느낌이에요."]
+  },
+  {
+    "id": 24,
+    "name": "토가라시",
+    "type": "일식",
+    "distance_desc": "도보 7분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.514795,
+    "lng": 127.028943,
+    "menu": [
+      { "name": "토가라시라멘", "price": "11000" },
+      { "name": "가라아게카레라이스", "price": "11000" },
+      { "name": "토가라시동", "price": "11000" }
+    ],
+    "photo": "images/food/24.png",
+    "reviews": ["마제소바가 정말 맛있어요.", "밥 비벼 먹는 게 별미입니다."]
+  },
+  {
+    "id": 25,
+    "name": "가마솥순대국밥",
+    "type": "한식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.514985,
+    "lng": 127.031421,
+    "menu": [
+      { "name": "우사골순대국밥", "price": "10000" },
+      { "name": "우사골수육국밥", "price": "10000" }
+    ],
+    "photo": "images/food/25.png",
+    "reviews": ["든든한 국밥 한 그릇.", "김치가 맛있어서 국밥이랑 잘 어울려요."]
+  },
+  {
+    "id": 26,
+    "name": "알로하포케",
+    "type": "샐러드&샌드위치",
+    "distance_desc": "도보 7분",
+    "rating": 3,
+    "cleanliness": 4,
+    "lat": 37.51493,
+    "lng": 127.030078,
+    "menu": [
+      { "name": "하와이클래식참치&아보카도포케", "price": "14500" },
+      { "name": "튜나&샐몬포케", "price": "13500" },
+      { "name": "도토리이베리코포케", "price": "14500" }
+    ],
+    "photo": "images/food/26.png",
+    "reviews": ["신선하고 건강한 맛!", "재료 조합이 좋고 맛있어요."]
+  },
+  {
+    "id": 27,
+    "name": "향동가",
+    "type": "중식",
+    "distance_desc": "도보 6분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.516441,
+    "lng": 127.03136,
+    "menu": [
+      { "name": "평양냉면", "price": "16000" },
+      { "name": "평양비빔냉면", "price": "16000" },
+      { "name": "향동곰탕", "price": "15000" }
+    ],
+    "photo": "images/food/27.png",
+    "reviews": ["고추짜장이 매콤하니 맛있어요.", "양도 푸짐하고 좋습니다."]
+  },
+  {
+    "id": 28,
+    "name": "진전복삼계탕",
+    "type": "한식",
+    "distance_desc": "도보 6분",
+    "rating": 5,
+    "cleanliness": 4,
+    "lat": 37.516531,
+    "lng": 127.033708,
+    "menu": [
+      { "name": "전복삼계탕", "price": "21000" },
+      { "name": "진삼계탕", "price": "19000" },
+      { "name": "누룽지삼계탕", "price": "20000" }
+    ],
+    "photo": "images/food/28.png",
+    "reviews": ["몸보신하기 좋은 곳.", "국물이 진하고 건강해지는 맛이에요."]
+  },
+  {
+    "id": 29,
+    "name": "남자탕",
+    "type": "한식",
+    "distance_desc": "도보 3분",
+    "rating": 5,
+    "cleanliness": 3,
+    "lat": 37.51572,
+    "lng": 127.035004,
+    "menu": [
+      { "name": "남자탕", "price": "10000" },
+      { "name": "한방탕", "price": "13000" },
+      { "name": "순살감자탕", "price": "11000" }
+    ],
+    "photo": "images/food/29.png",
+    "reviews": ["국물이 정말 진국입니다.", "김치랑 깍두기가 맛있어요."]
+  },
+  {
+    "id": 30,
+    "name": "가람국시",
+    "type": "한식",
+    "distance_desc": "도보 7분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.517047,
+    "lng": 127.034115,
+    "menu": [
+      { "name": "멸치칼국수", "price": "11000" },
+      { "name": "콩국수", "price": "12000" },
+      { "name": "소고기칼국수", "price": "12000" }
+    ],
+    "photo": "images/food/30.png",
+    "reviews": ["만두가 크고 맛있어요.", "국물이 깔끔합니다."]
+  },
+  {
+    "id": 31,
+    "name": "난랑",
+    "type": "중식",
+    "distance_desc": "도보 4분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.515402,
+    "lng": 127.031672,
+    "menu": [
+      { "name": "짜장면", "price": "9000" },
+      { "name": "해물짬뽕", "price": "11000" },
+      { "name": "옛날볶음밥", "price": "10000" }
+    ],
+    "photo": "images/food/31.png",
+    "reviews": ["요리가 맛있는 중식당.", "분위기가 고급스러워요."]
+  },
+  {
+    "id": 32,
+    "name": "싸다김밥",
+    "type": "분식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.515686,
+    "lng": 127.030238,
+    "menu": [],
+    "photo": "images/food/32.png",
+    "reviews": ["메뉴가 다양해서 좋아요.", "간단하게 식사하기 좋은 곳."]
+  },
+  {
+    "id": 33,
+    "name": "돈앤동",
+    "type": "한식",
+    "distance_desc": "도보 6분",
+    "rating": 3,
+    "cleanliness": 3,
+    "lat": 37.516604,
+    "lng": 127.032045,
+    "menu": [
+      { "name": "시오라멘", "price": "11000" },
+      { "name": "기본돈까스", "price": "13000" },
+      { "name": "매콤미소라멘", "price": "11000" }
+    ],
+    "photo": "images/food/33.png",
+    "reviews": ["가성비 좋은 백반집.", "집밥 같은 느낌이에요."]
+  },
+  {
+    "id": 34,
+    "name": "식당민홍",
+    "type": "한식",
+    "distance_desc": "도보 9분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.518334,
+    "lng": 127.029994,
+    "menu": [],
+    "photo": "images/food/34.png",
+    "reviews": ["반찬이 정갈하고 맛있어요.", "든든한 한 끼 식사로 최고."]
+  },
+  {
+    "id": 35,
+    "name": "나주곰탕 학동점",
+    "type": "한식",
+    "distance_desc": "도보 3분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.515777,
+    "lng": 127.033441,
+    "menu": [
+      { "name": "나주곰탕", "price": "10000" },
+      { "name": "설렁탕", "price": "11000" },
+      { "name": "얼큰곰탕", "price": "9500" }
+    ],
+    "photo": "images/food/35.png",
+    "reviews": ["국물이 맑고 깔끔해요.", "뜨끈한 국물이 생각날 때 가요."]
+  },
+  {
+    "id": 36,
+    "name": "콩뿌리 콩나물국밥",
+    "type": "한식",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.515257,
+    "lng": 127.032651,
+    "menu": [
+      { "name": "콩나물국밥", "price": "9000" },
+      { "name": "수제돈가스", "price": "11000" },
+      { "name": "비빔국수", "price": "9000" }
+    ],
+    "photo": "images/food/36.png",
+    "reviews": ["해장하기 딱 좋아요.", "저렴하고 든든하게 먹을 수 있어요."]
+  },
+  {
+    "id": 37,
+    "name": "써브웨이",
+    "type": "샐러드&샌드위치",
+    "distance_desc": "도보 8분",
+    "rating": 5,
+    "cleanliness": 4,
+    "lat": 37.514197,
+    "lng": 127.029574,
+    "menu": [],
+    "photo": "images/food/37.png",
+    "reviews": ["내 마음대로 만들어 먹을 수 있어서 좋아요.", "야채가 신선해서 맛있어요."]
+  },
+  {
+    "id": 38,
+    "name": "청양해물칼국수",
+    "type": "한식",
+    "distance_desc": "도보 9분",
+    "rating": 5,
+    "cleanliness": 3,
+    "lat": 37.51971,
+    "lng": 127.031879,
+    "menu": [
+      { "name": "해물칼국수", "price": "9000" },
+      { "name": "해물수제비", "price": "9000" },
+      { "name": "보리밥", "price": "9000" }
+    ],
+    "photo": "images/food/38.png",
+    "reviews": ["해물이 푸짐하고 국물이 시원해요.", "김치가 맛있어서 칼국수랑 잘 어울려요."]
+  },
+  {
+    "id": 39,
+    "name": "사랑채",
+    "type": "한식",
+    "distance_desc": "도보 7분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.516002,
+    "lng": 127.032653,
+    "menu": [
+      { "name": "낙지비빔밥", "price": "12000" },
+      { "name": "제육덮밥", "price": "10000" },
+      { "name": "고등어구이", "price": "10000" }
+    ],
+    "photo": "images/food/39.png",
+    "reviews": ["청국장 냄새도 안 나고 구수해요.", "집밥이 생각나는 맛입니다."]
+  },
+  {
+    "id": 40,
+    "name": "다모아 분식",
+    "type": "분식",
+    "distance_desc": "도보 9분",
+    "rating": 5,
+    "cleanliness": 4,
+    "lat": 37.520313,
+    "lng": 127.031877,
+    "menu": [
+      { "name": "떡볶이", "price": "5000" },
+      { "name": "순대", "price": "5000" },
+      { "name": "튀김", "price": "5000" }
+    ],
+    "photo": "images/food/40.png",
+    "reviews": ["싸다김밥 싸다구 날리는 맛! 근데 좀 짬", "옛날 학교 앞 떡볶이 맛이에요.", "저렴하고 맛있어요!"]
+  }
+]

@@ -1,0 +1,240 @@
+[
+  {
+    "id": 1,
+    "name": "코너힐그로서리",
+    "type": "카페",
+    "distance_desc": "도보 3분",
+    "rating": 3,
+    "cleanliness": 4,
+    "lat": 37.516502,
+    "lng": 127.032292,
+    "menu": [
+      { "name": "아메리카노", "price": "3800" },
+      { "name": "카페라떼", "price": "4500" },
+      { "name": "코너힐커피", "price": "5500" }
+    ],
+    "photo": "images/coffee/1.png",
+    "reviews": ["커피도 맛있고 빵도 맛있어요.", "분위기가 좋아서 브런치하기 좋아요."],
+    "buff": "HP 회복",
+    "buff_icon": "❤️",
+    "buff_desc": "HP +30 회복. 브런치의 힘으로 체력을 채운다!",
+    "buff_color": "#ff4444"
+  },
+  {
+    "id": 2,
+    "name": "투썸플레이스",
+    "type": "카페",
+    "distance_desc": "도보 6분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.51427,
+    "lng": 127.030395,
+    "menu": [
+      { "name": "아메리카노", "price": "4700" }
+    ],
+    "photo": "images/coffee/2.png",
+    "reviews": ["케이크가 맛있어요.", "매장이 넓어서 좋아요."],
+    "buff": "마나 회복",
+    "buff_icon": "💙",
+    "buff_desc": "MP +50 회복. 달콤한 케이크로 마나를 충전!",
+    "buff_color": "#4488ff"
+  },
+  {
+    "id": 3,
+    "name": "이디야커피",
+    "type": "카페",
+    "distance_desc": "도보 2분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.514974,
+    "lng": 127.033114,
+    "menu": [
+      { "name": "아메리카노", "price": "3200" }
+    ],
+    "photo": "images/coffee/3.png",
+    "reviews": ["가성비 좋은 커피!", "간단히 커피 마시기 좋아요."],
+    "buff": "이동속도 증가",
+    "buff_icon": "💨",
+    "buff_desc": "이동속도 +15%. 가성비 커피로 빠르게 움직인다!",
+    "buff_color": "#44ff44"
+  },
+  {
+    "id": 4,
+    "name": "파퓰러커피",
+    "type": "카페",
+    "distance_desc": "도보 10분",
+    "rating": 5,
+    "cleanliness": 4,
+    "lat": 37.513795,
+    "lng": 127.028132,
+    "menu": [
+      { "name": "아메리카노", "price": "4000" }
+    ],
+    "photo": "images/coffee/4.png",
+    "reviews": ["커피 맛이 좋아요.", "조용하고 분위기 있습니다."],
+    "buff": "치명타 확률 증가",
+    "buff_icon": "⚡",
+    "buff_desc": "치명타 +20%. 깊은 풍미가 집중력을 극대화!",
+    "buff_color": "#ffaa00"
+  },
+  {
+    "id": 5,
+    "name": "스타벅스",
+    "type": "카페",
+    "distance_desc": "도보 7분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.514658,
+    "lng": 127.030796,
+    "menu": [
+      { "name": "아메리카노", "price": "4700" }
+    ],
+    "photo": "images/coffee/5.png",
+    "reviews": ["믿고 마시는 스타벅스.", "매장이 넓고 쾌적해요."],
+    "buff": "방어력 증가",
+    "buff_icon": "🛡️",
+    "buff_desc": "방어력 +25. 안정적인 맛이 든든한 보호막을!",
+    "buff_color": "#8888ff"
+  },
+  {
+    "id": 6,
+    "name": "메머드커피",
+    "type": "카페",
+    "distance_desc": "도보 7분",
+    "rating": 5,
+    "cleanliness": 4,
+    "lat": 37.517395,
+    "lng": 127.03228,
+    "menu": [
+      { "name": "아메리카노", "price": "1600" }
+    ],
+    "photo": "images/coffee/6.png",
+    "reviews": ["양이 정말 많고 저렴해요.", "가성비 최고입니다."],
+    "buff": "공격속도 증가",
+    "buff_icon": "🗡️",
+    "buff_desc": "공격속도 +30%. 대용량 카페인이 손을 빠르게!",
+    "buff_color": "#ff6644"
+  },
+  {
+    "id": 7,
+    "name": "빽다방",
+    "type": "카페",
+    "distance_desc": "도보 9분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.519289,
+    "lng": 127.031186,
+    "menu": [
+      { "name": "아메리카노", "price": "2000" }
+    ],
+    "photo": "images/coffee/7.png",
+    "reviews": ["저렴하고 양 많아요.", "달달한 커피가 땡길 때 좋아요."],
+    "buff": "경험치 부스트",
+    "buff_icon": "✨",
+    "buff_desc": "EXP 획득 +50%. 달콤한 당 충전으로 성장 가속!",
+    "buff_color": "#ffcc00"
+  },
+  {
+    "id": 8,
+    "name": "토브",
+    "type": "카페",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.517069,
+    "lng": 127.030425,
+    "menu": [
+      { "name": "토브버거", "price": "5900" },
+      { "name": "불고기치즈버거", "price": "6900" },
+      { "name": "베이컨치즈버거", "price": "7800" }
+    ],
+    "photo": "images/coffee/8.png",
+    "reviews": ["커피가 정말 맛있어요.", "분위기가 아늑하고 좋습니다."],
+    "buff": "올스탯 증가",
+    "buff_icon": "🌟",
+    "buff_desc": "전 스탯 +10. 버거+커피 콤보의 만능 버프!",
+    "buff_color": "#ff44ff"
+  },
+  {
+    "id": 9,
+    "name": "씨벨커피",
+    "type": "카페",
+    "distance_desc": "도보 5분",
+    "rating": 4,
+    "cleanliness": 4,
+    "lat": 37.516527,
+    "lng": 127.032086,
+    "menu": [
+      { "name": "아메리카노", "price": "4700" },
+      { "name": "온더벨", "price": "6000" },
+      { "name": "씨벨라떼", "price": "6000" }
+    ],
+    "photo": "images/coffee/9.png",
+    "reviews": ["커피 맛이 진하고 고소해요.", "디저트 종류가 다양해요."],
+    "buff": "행운 증가",
+    "buff_icon": "🍀",
+    "buff_desc": "행운 +25. 다양한 디저트가 운을 끌어온다!",
+    "buff_color": "#44ffaa"
+  },
+  {
+    "id": 10,
+    "name": "우프 학동점",
+    "type": "카페",
+    "distance_desc": "도보 7분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.516352,
+    "lng": 127.031609,
+    "menu": [
+      { "name": "치폴레클럽샌드위치", "price": "12900" },
+      { "name": "오믈렛샌드위치", "price": "11900" },
+      { "name": "크로와상샌드위치", "price": "7900" }
+    ],
+    "photo": "images/coffee/10.png",
+    "reviews": ["도넛이 정말 맛있어요!", "인테리어가 예뻐서 사진 찍기 좋아요."],
+    "buff": "스태미나 회복",
+    "buff_icon": "💪",
+    "buff_desc": "스태미나 +40. 든든한 샌드위치로 체력 풀충전!",
+    "buff_color": "#ff8844"
+  },
+  {
+    "id": 11,
+    "name": "솔티버터스윗",
+    "type": "카페",
+    "distance_desc": "도보 9분",
+    "rating": 5,
+    "cleanliness": 4,
+    "lat": 37.518611,
+    "lng": 127.031734,
+    "menu": [
+      { "name": "에그타르트", "price": "3500" },
+      { "name": "두바이초코마들렌", "price": "4000" },
+      { "name": "말돈소금빵", "price": "3000" }
+    ],
+    "photo": "images/coffee/11.png",
+    "reviews": ["소금빵이 정말 맛있어요.", "갓 나온 빵은 최고!"],
+    "buff": "집중력 증가",
+    "buff_icon": "🎯",
+    "buff_desc": "집중력 +35. 갓 나온 빵 향기가 정신을 맑게!",
+    "buff_color": "#aa44ff"
+  },
+  {
+    "id": 12,
+    "name": "브릭커피",
+    "type": "카페",
+    "distance_desc": "도보 6분",
+    "rating": 4,
+    "cleanliness": 3,
+    "lat": 37.516505,
+    "lng": 127.032034,
+    "menu": [
+      { "name": "아메리카노", "price": "4800" }
+    ],
+    "photo": "images/coffee/12.png",
+    "reviews": ["커피 맛이 괜찮아요.", "조용해서 작업하기 좋아요."],
+    "buff": "은신",
+    "buff_icon": "👻",
+    "buff_desc": "은신 30초. 조용한 공간에서 존재감을 지운다!",
+    "buff_color": "#888888"
+  }
+]
